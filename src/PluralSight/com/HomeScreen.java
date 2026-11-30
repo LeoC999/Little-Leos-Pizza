@@ -4,7 +4,7 @@ import java.io.FileNotFoundException;
 import java.util.Scanner;
 
 public class HomeScreen {
-    public static void homeScreen (Scanner itspizzatime ) throws FileNotFoundException {
+    public static void homeScreen (Scanner itspizzatime ) throws FileNotFoundException, InterruptedException {
         boolean running = true;
         while (running) {
 
@@ -17,7 +17,7 @@ public class HomeScreen {
 
             switch (startingOrder) {
                 case "0":
-                    OrderingPizza.pizza(itspizzatime);
+                    OrderingPizza.orders(itspizzatime);
                     break;
                 case "1":
                     running = false;
