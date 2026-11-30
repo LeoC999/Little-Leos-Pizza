@@ -1,7 +1,11 @@
 package PluralSight.com;
 
-public class PizzaTime {
-    public static void main(String[] args) {
+import java.io.FileNotFoundException;
+import java.util.Scanner;
 
+public class PizzaTime {
+    public static void main(String[] args) throws FileNotFoundException {
+      Scanner itsPizzaTime = new Scanner(System.in);
+      HomeScreen.homeScreen(itsPizzaTime);
     }
 }
