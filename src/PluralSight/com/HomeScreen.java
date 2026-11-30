@@ -5,6 +5,25 @@ import java.util.Scanner;
 
 public class HomeScreen {
     public static void homeScreen (Scanner itspizzatime ) throws FileNotFoundException {
-    System.out.println("Welcome to Leo's Pizza ");
+        boolean running = true;
+        while (running) {
+
+            System.out.println("Welcome to Leo's Pizza! ");
+            System.out.println("To help you get started press 0 to place an order.");
+            System.out.println("If you wish to leave without placing an order press 1 to exit.");
+            System.out.println("Input your number here: ");
+
+            String startingOrder = itspizzatime.nextLine();
+
+            switch (startingOrder) {
+                case "0":
+                    OrderingPizza.pizza(itspizzatime);
+                    break;
+                case "1":
+                    running = false;
+                    break;
+            }
+
+        }
     }
 }
