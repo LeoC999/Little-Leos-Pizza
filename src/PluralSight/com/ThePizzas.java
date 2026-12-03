@@ -120,7 +120,6 @@ public class ThePizzas {
 
     public static  ThePizzas pizzas(Scanner itsPizzaTime) {
 
-
             //size choices
 
             System.out.println("Welcome to Pizza time, select your size to get started");
@@ -148,7 +147,7 @@ public class ThePizzas {
             //Meat
             System.out.println("Chose a meat topping \nPepporoni \nHam \nSasuage \nBacon \nChicken \nMeatball");
             System.out.println("Enter your desired meat:");
-            String meat = itsPizzaTime.next();
+            String meat = itsPizzaTime.nextLine();
             System.out.println("Extra " + meat + "? (yes/no)");
 
             boolean extraMeat =

@@ -107,7 +107,7 @@ public class OrderingPizza {
             System.out.println("Press 4 if you'd like to Check out and see your total");
             System.out.println("Press 5 if you'd like to cancel your order");
 
-            String choice = itsPizzaTime.next();
+            String choice = itsPizzaTime.nextLine();
 
             switch (choice) {
                 case "1":
