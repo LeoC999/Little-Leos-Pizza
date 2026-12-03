@@ -119,7 +119,7 @@ public class BigReceipts {
 
         BufferedReader reader =
                 new BufferedReader(
-                        new FileReader("receipt.txt"));
+                        new FileReader("Receipt.txt"));
 
         String line;
 
