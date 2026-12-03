@@ -1,10 +1,11 @@
 package PluralSight.com;
 
 import java.io.FileNotFoundException;
+import java.io.IOException;
 import java.util.Scanner;
 
 public class HomeScreen {
-    public static void homeScreen (Scanner itspizzatime ) throws FileNotFoundException, InterruptedException {
+    public static void homeScreen (Scanner itspizzatime ) throws IOException, InterruptedException {
         boolean running = true;
         while (running) {
 
