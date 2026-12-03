@@ -17,6 +17,7 @@ public class ThePizzas {
         this.stuffedcrust = stuffedcrust;
         this.pizzaTopings = new ArrayList<>();
     }
+
     public List<PizzaTopings> getPizzaTopings() {
         return pizzaTopings;
     }
@@ -37,7 +38,7 @@ public class ThePizzas {
         pizzaTopings.add(topping);
     }
 
-    public double getprice() {
+    public double getPrice() {
         double price = 0.0;
         // Base pizza price
         switch (size) {
@@ -105,12 +106,9 @@ public class ThePizzas {
                             price += .90;
                         }
                     }
-
                     break;
+
                 case REGULAR:
-                    price += 0;
-                    break;
-
                 case SAUCE:
                     price += 0;
                     break;
@@ -120,96 +118,124 @@ public class ThePizzas {
         return price;
     }
 
-        public static void pizzas (Scanner itsPizzaTime){
-            boolean running = true;
-            while (running) {
+    public static  ThePizzas pizzas(Scanner itsPizzaTime) {
 
-                //size choices
 
-                System.out.println("Welcome to Pizza time, select your size to get started");
-                System.out.println("Our sizes are: \n8 inch \n12 inch \n16 inch");
-                System.out.println("Enter your desired size:");
-                String size = itsPizzaTime.nextLine();
+            //size choices
 
-                //crust choices
+            System.out.println("Welcome to Pizza time, select your size to get started");
+            System.out.println("Our sizes are: \n8 inch \n12 inch \n16 inch");
+            System.out.println("Enter your desired size:");
+            String size = itsPizzaTime.nextLine();
 
-                System.out.println("Here are our crust options:");
-                System.out.println("Here are our options: \nThin \nRegular \nThick \nCauliflower");
-                System.out.println("Enter your desired crust:");
-                String crust = itsPizzaTime.nextLine();
+            //crust choices
 
-                //Extra stuffed crust
+            System.out.println("Here are our crust options:");
+            System.out.println("Here are our options: \nThin \nRegular \nThick \nCauliflower");
+            System.out.println("Enter your desired crust:");
+            String crust = itsPizzaTime.nextLine();
 
-                System.out.println("Would you like Stuffed crust? Yes or No?");
-                System.out.println("Enter yes or no here:");
-                boolean stuffedcrust = itsPizzaTime.nextLine().equalsIgnoreCase("Yes");
+            //Extra stuffed crust
 
-                //Making the pizza order in reality
+            System.out.println("Would you like Stuffed crust? Yes or No?");
+            System.out.println("Enter yes or no here:");
+            boolean stuffedcrust = itsPizzaTime.nextLine().equalsIgnoreCase("Yes");
 
-                ThePizzas pizza = new ThePizzas(size, crust, stuffedcrust);
+            //Making the pizza order in reality
 
-                //Meat
-                System.out.println("Chose a meat topping \nPepporoni \nHam \nSasuage \nBacon \nChicken \nMeatball");
-                System.out.println("Enter your desired meat:");
-                String meat = itsPizzaTime.next();
-                System.out.println("Extra " + meat + "? (yes/no)");
+            ThePizzas pizza = new ThePizzas(size, crust, stuffedcrust);
 
-                boolean extraMeat =
-                        itsPizzaTime.nextLine().equalsIgnoreCase("yes");
+            //Meat
+            System.out.println("Chose a meat topping \nPepporoni \nHam \nSasuage \nBacon \nChicken \nMeatball");
+            System.out.println("Enter your desired meat:");
+            String meat = itsPizzaTime.next();
+            System.out.println("Extra " + meat + "? (yes/no)");
 
-                pizza.addTopping(
-                        new PizzaTopings(meat,ToppingCategory.MEAT,extraMeat));
-                // Cheese
-                System.out.println("Choose a cheese:");
+            boolean extraMeat =
+                    itsPizzaTime.nextLine().equalsIgnoreCase("yes");
 
-                String cheese = itsPizzaTime.nextLine();
+            pizza.addTopping(
+                    new PizzaTopings(meat, ToppingCategory.MEAT, extraMeat));
+            // Cheese
+            System.out.println(
+                    "Choose a cheese:\n" +
+                            "Mozzarella\n" +
+                            "Parmesan\n" +
+                            "Ricotta\n" +
+                            "Goat Cheese\n" +
+                            "Feta");
 
-                System.out.println("Extra cheese? (yes/no)");
+            String cheese = itsPizzaTime.nextLine();
 
-                boolean extraCheese =
-                        itsPizzaTime.nextLine().equalsIgnoreCase("yes");
+            System.out.println("Extra cheese? (yes/no)");
 
-                pizza.addTopping(
-                        new PizzaTopings(
-                                cheese,
-                                ToppingCategory.CHEESE,
-                                extraCheese));
+            boolean extraCheese =
+                    itsPizzaTime.nextLine().equalsIgnoreCase("yes");
 
-                // Sauce
-                System.out.println("Choose a sauce:");
+            pizza.addTopping(
+                    new PizzaTopings(
+                            cheese,
+                            ToppingCategory.CHEESE,
+                            extraCheese));
 
-                String sauce = itsPizzaTime.nextLine();
+            // Sauce
+            System.out.println(
+                    "Choose a sauce:\n" +
+                            "Marinara\n" +
+                            "Alfredo\n" +
+                            "Pesto\n" +
+                            "BBQ\n" +
+                            "Buffalo\n" +
+                            "Olive Oil");
 
-                pizza.addTopping(
-                        new PizzaTopings(
-                                sauce,
-                                ToppingCategory.SAUCE,
-                                false));
+            String sauce = itsPizzaTime.nextLine();
 
-                // Regular Topping
-                System.out.println("Choose a regular topping:");
+            pizza.addTopping(
+                    new PizzaTopings(
+                            sauce,
+                            ToppingCategory.SAUCE,
+                            false));
 
-                String regular = itsPizzaTime.nextLine();
+            // Regular Topping
+            System.out.println(
+                    "Choose a regular topping:\n" +
+                            "Onions\n" +
+                            "Mushrooms\n" +
+                            "Bell Peppers\n" +
+                            "Olives\n" +
+                            "Tomatoes\n" +
+                            "Spinach\n" +
+                            "Basil\n" +
+                            "Pineapple\n" +
+                            "Anchovies");
 
-                pizza.addTopping(
-                        new PizzaTopings(
-                                regular,
-                                ToppingCategory.REGULAR,
-                                false));
+            String regular = itsPizzaTime.nextLine();
 
-                // Receipt Preview
-                System.out.println("Pizza Size: " + pizza.getSize());
-                System.out.println("Crust: " + pizza.getCrust());
-                System.out.println("Stuffed Crust: " + pizza.getStuffedcrust());
-                System.out.println("Total Price: $" + pizza.getprice());
+            pizza.addTopping(
+                    new PizzaTopings(
+                            regular,
+                            ToppingCategory.REGULAR,
+                            false));
+
+            // Receipt Preview
+            System.out.println("Pizza Size: " + pizza.getSize());
+            System.out.println("Crust: " + pizza.getCrust());
+            System.out.println("Stuffed Crust: " + pizza.getStuffedcrust());
+            System.out.println("Total Price: $" + pizza.getPrice());
+            System.out.println("Toppings:");
+
+            for (PizzaTopings topping : pizza.getPizzaTopings()) {
+
+                if (topping.isExtra()) {
+                    System.out.println("Extra " + topping.getName());
+                } else {
+                    System.out.println(topping.getName());
+                }
             }
-
-
-
-
-
-
-            }
+        return pizza;
         }
+        
+    }
+
 
 

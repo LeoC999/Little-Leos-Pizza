@@ -3,18 +3,23 @@ package PluralSight.com;
 import java.io.FileNotFoundException;
 
 public class GarlicKnots {
-    public static void garlicKnots() throws FileNotFoundException {}
-
-    private float garlicKnots = 1.50f;
 
 
-    private GarlicKnots(float garlicKnots) {
-        this.garlicKnots = garlicKnots;
+    public double getPrice() {
+        return 1.50;
+    }
+    public static GarlicKnots garlicKnots() {
+
+        GarlicKnots knots = new GarlicKnots();
+
+        System.out.println("Garlic Knots added.");
+        System.out.println(
+                "Price: $" +
+                        knots.getPrice());
+
+        return knots;
     }
 
-    public float getGarlicKnots() {
-        return garlicKnots;
-    }
 }
 
 
