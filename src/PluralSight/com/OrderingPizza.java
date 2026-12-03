@@ -2,6 +2,7 @@ package PluralSight.com;
 
 import java.io.FileNotFoundException;
 
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
@@ -94,7 +95,7 @@ public class OrderingPizza {
     }
 
 
-    public static void orders(Scanner itsPizzaTime) throws FileNotFoundException, InterruptedException {
+    public static void orders(Scanner itsPizzaTime) throws IOException, InterruptedException {
 
         OrderingPizza order = new OrderingPizza();
 
@@ -137,6 +138,8 @@ public class OrderingPizza {
                 case "4":
 
                     order.displayOrder();
+
+                    BigReceipts.saveReceipt(order);
 
                     System.out.println(
                             "Grand Total: $" +
