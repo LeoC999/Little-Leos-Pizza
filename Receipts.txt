@@ -1,17 +1,18 @@
 ========== RECEIPT ==========
-Date: 12/04/2026 08:48:54
+Date: 12/04/2026 09:04:43
 
 PIZZA
-Size: 12 inch
-Crust: thin
+Size: 8 inch
+Crust: thick
 Stuffed Crust: true
 Toppings:
-- Extra chicken
-- Extra parmesan
-- olive oil
-- mushrooms
-Pizza Total: $19.1
+- Extra bacon
+- Extra feta
+- bbq
+- spinach
+Pizza Total: $13.05
 
+Garlic Knots: $1.5
 
-GRAND TOTAL: $19.1
+GRAND TOTAL: $14.55
 ============================
