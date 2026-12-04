@@ -11,7 +11,7 @@ public class BigReceipts {
 
         BufferedWriter writer =
                 new BufferedWriter(
-                        new FileWriter("receipt.txt"));
+                        new FileWriter("Receipts.txt"));
 
         LocalDateTime now = LocalDateTime.now();
 
@@ -119,7 +119,7 @@ public class BigReceipts {
 
         BufferedReader reader =
                 new BufferedReader(
-                        new FileReader("Receipt.txt"));
+                        new FileReader("Receipts.txt"));
 
         String line;
 
