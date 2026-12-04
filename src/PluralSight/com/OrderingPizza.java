@@ -141,10 +141,6 @@ public class OrderingPizza {
 
                     BigReceipts.saveReceipt(order);
 
-                    System.out.println(
-                            "Grand Total: $" +
-                                    order.getPrice());
-
                     running = false;
 
                     break;

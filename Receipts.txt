@@ -1,8 +1,17 @@
 ========== RECEIPT ==========
-Date: 12/03/2026 15:39:18
+Date: 12/04/2026 08:48:54
 
-Drink: $0.0
-Garlic Knots: $1.5
+PIZZA
+Size: 12 inch
+Crust: thin
+Stuffed Crust: true
+Toppings:
+- Extra chicken
+- Extra parmesan
+- olive oil
+- mushrooms
+Pizza Total: $19.1
 
-GRAND TOTAL: $1.5
+
+GRAND TOTAL: $19.1
 ============================
